@@ -113,6 +113,7 @@ OR
 <p><code> <a href="https://github.com/iOfficeAI/AionUi?utm_source=ai-coding-landscape" target="_blank">AionUi</a> - Free, open-source cowork desktop app with a built-in agent, multi-agent support, any API key, remote access, and 24/7 automation; Apache 2.0, 34K+ GitHub stars </code></p>
 <p><code> <a href="https://github.com/winfunc/opcode?utm_source=ai-coding-landscape" target="_blank">Opcode (formerly Claudia)</a> - Desktop app and toolkit for Claude Code; create custom agents, manage interactive sessions, and run background agents; AGPL-3.0, 22K+ GitHub stars </code></p>
 <p><code> <a href="https://github.com/stravu/crystal?utm_source=ai-coding-landscape" target="_blank">Crystal</a> - Desktop app from Stravu for running parallel AI coding sessions in isolated Git worktrees; MIT, 3K+ GitHub stars - [Deprecated February 26, 2026; replaced by Nimbalyst] </code></p>
+<p><code> <a href="https://lpm.cx/?utm_source=ai-coding-landscape" target="_blank">lpm</a> - Open-source desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI and OpenCode in a built-in terminal next to a project's dev servers, each agent in its own git worktree or project copy </code></p>
 
 
 <br /><br />
