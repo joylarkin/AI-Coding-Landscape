@@ -239,6 +239,7 @@ OR
 <p><code> <a href="https://www.honeycomb.io?utm_source=ai-coding-landscape" target="_blank">Honeycomb MCP</a> - Observability platform with expanded MCP integrations across AI coding tools (March 2026) </code></p>
 <p><code> <a href="https://www.agentops.ai?utm_source=ai-coding-landscape" target="_blank">AgentOps</a> - YC W24 open-source agent engineering platform; session replay, cost tracking, failure detection across CrewAI, LangGraph, OpenAI Agents SDK </code></p>
 <p><code> <a href="https://www.sim.ai?utm_source=ai-coding-landscape" target="_blank">Sim</a> - YC X25 ($7M Series A) open-source (Apache 2.0) visual drag-and-drop agent workflow builder; 30K+ GitHub stars; AI-native alternative to n8n and Langflow </code></p>
+<p><code> <a href="https://stackxapp.com/cli?utm_source=ai-coding-landscape" target="_blank">StackX</a> - Local CLI that audits, fixes and syncs AI coding configs for Cursor, Claude Code and Codex: token cost per MCP server/rule file, drift, leaked keys. Free MIT, zero telemetry. </code></p>
 
 
 
