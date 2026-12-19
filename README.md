@@ -248,6 +248,7 @@ OR
 
 <p><code>Projects submitted by the people who make them. Want to add yours? <a href="https://github.com/joylarkin/AI-Coding-Landscape/pulls" target="_blank">Open a pull request</a>.</code></p>
 
+<p><code> <a href="https://github.com/mschr703/branchloom" target="_blank">Branchloom</a> - Source-available Windows workspace for visual project planning and running Codex CLI or Claude Code in optional Git worktrees, with diff review before integration (PolyForm Noncommercial 1.0.0). </code></p>
 <p><code> <a href="https://www.codealong.com/?utm_source=ai-coding-landscape" target="_blank">Codealong</a> - Free, open-source (Apache 2.0) desktop app that tracks your Claude Code, Codex, OpenCode, Antigravity, and Cursor sessions, grouped by repo, worktree, and pull request; handles approvals, drafts pull request reviews, and shows plan usage per account; no account or API key needed </code></p>
 <p><code> <a href="https://github.com/cpys/codex-quota-overlay?utm_source=ai-coding-landscape" target="_blank">Codex Quota Overlay</a> - Free, open-source (MIT) Windows 10/11 companion for the Codex desktop app; shows each quota bucket and its reset countdown beside the conversation title, with optional pace, forecast, and history views; reads quota data from Codex's local App Server; independent project, not affiliated with OpenAI </code></p>
 <p><code> <a href="https://hol.org/plugins?utm_source=ai-coding-landscape" target="_blank">HOL Plugins</a> - Directory of AI coding plugins, skills, and MCP servers, ranked by trust score </code></p>
