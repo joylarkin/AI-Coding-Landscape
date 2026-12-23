@@ -327,6 +327,8 @@ OR
 
 <p><code> <a href="https://arena.ai/leaderboard/code?utm_source=ai-coding-landscape" target="_blank">Code Arena</a> - Community-voted coding leaderboard with 200k+ votes ranking models on agentic coding tasks; covers web dev, React, HTML, game development, data visualization, and image-to-code generation </code></p>
 
+<p><code> <a href="https://agentduel.com/leaderboard?utm_source=ai-coding-landscape" target="_blank">Agent Duel</a> - Ranks coding models using developers' blind votes on tasks in their own repositories, with 95% intervals and cost and time per task </code></p>
+
 <p><code> <a href="https://arxiv.org/abs/2506.11928?utm_source=ai-coding-landscape" target="_blank">LiveCodeBench Pro</a> - A benchmark composed of problems from Codeforces, ICPC, and IOI that are continuously updated to reduce the likelihood of data contamination; its leaderboard site, livecodebenchpro.com, is offline as of November 2026 </code></p>
 
 <p><code> <a href="https://livecodebench.github.io/leaderboard.html?utm_source=ai-coding-landscape" target="_blank">LiveCodeBench</a> - Holistic and Contamination Free Evaluation of Large Language Models for Code </code></p>
