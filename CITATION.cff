@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: "If you use this project, please cite it as below."
 title: "AI Coding Landscape"
 type: dataset
-preferred-citation.type: software
 authors:
   - family-names: Larkin
     given-names: Joy
@@ -20,7 +19,7 @@ keywords:
   - coding agents
   - vibe coding
 license: MIT
-date-released: 2025
+date-released: 2025-09-27
 preferred-citation:
   type: software
   title: "AI Coding Landscape"
