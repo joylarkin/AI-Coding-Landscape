@@ -242,6 +242,7 @@ OR
 <p><code> <a href="https://www.agentops.ai?utm_source=ai-coding-landscape" target="_blank">AgentOps</a> - YC W24 open-source agent engineering platform; session replay, cost tracking, failure detection across CrewAI, LangGraph, OpenAI Agents SDK </code></p>
 <p><code> <a href="https://www.sim.ai?utm_source=ai-coding-landscape" target="_blank">Sim</a> - YC X25 ($7M Series A) open-source (Apache 2.0) visual drag-and-drop agent workflow builder; 30K+ GitHub stars; AI-native alternative to n8n and Langflow </code></p>
 <p><code> <a href="https://stackxapp.com/cli?utm_source=ai-coding-landscape" target="_blank">StackX</a> - Free, open-source (MIT) command-line tool that checks, fixes, and syncs the AI setup files for Cursor, Claude Code, and Codex on your own machine; shows the token cost of each MCP server and rule file, and flags leaked keys and files that have fallen out of sync; collects no usage data </code></p>
+<p><code> <a href="https://uncrooked.app/?utm_source=ai-coding-landscape" target="_blank">Uncrooked</a> - Apple silicon Mac app (macOS 15+) and free MIT Claude Code Record button (github.com/uncrooked/record) for pointing at live web pages in Chrome, Safari, Edge, Brave, or Vivaldi and speaking layout fixes; runs voice transcription locally and sends marked screenshots plus source lines into Claude Code or Codex (paste for Cursor); MIT plugin requires the paid Mac app beside it (10 recordings free, then US$15 a month or US$99 a year) </code></p>
 
 
 
