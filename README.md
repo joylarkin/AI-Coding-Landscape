@@ -283,6 +283,7 @@ OR
 <p><code> <a href="https://vibeide.dev/?utm_source=ai-coding-landscape" target="_blank">VibeiDE</a> - Desktop app that orchestrates the coding agent CLIs you already use (Claude Code, Codex, and OpenCode); queues tasks across projects, runs them in parallel, and holds each result for your review; early access </code></p>
 <p><code> <a href="https://vibetoolrank.com/?utm_source=ai-coding-landscape" target="_blank">VibeToolRank</a> - Independent hands-on tests of AI coding tools on the same standard tasks, with scores, run counts, test dates, and free-tier limits </code></p>
 <p><code> <a href="https://github.com/yylo-dev/yylo?utm_source=ai-coding-landscape" target="_blank">YYLO</a> - Open-source (MIT) command-line orchestrator for coding agents; runs each task in its own branch and worktree, with a merge queue that handles risk-based review; on npm as @yylo/cli </code></p>
+<p><code> <a href="https://zipline.fast/?utm_source=ai-coding-landscape" target="_blank">Zipline</a> - Managed Linux runners for GitHub Actions with a hosted MCP server; coding agents such as Claude Code, Codex, and Cursor can list runs, read job logs, and run failed jobs again; closed source, $0.001 per vCPU-minute with 12,000 free vCPU-minutes a month </code></p>
 
 
 
